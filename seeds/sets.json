@@ -1,0 +1,1225 @@
+[
+  {
+    "title": "100만원으로 내 인생 만들기",
+    "description": "딱 100만원. 차, 집, 직업, 연봉까지 다 사긴 어려워요. 뭘 포기할지가 진짜 게임.",
+    "budget": 100,
+    "allowSkip": true,
+    "categories": [
+      {
+        "id": 1,
+        "name": "차",
+        "emoji": "🚗",
+        "options": [
+          {
+            "id": 9,
+            "name": "스쿠터",
+            "price": 5,
+            "emoji": "🛵"
+          },
+          {
+            "id": 10,
+            "name": "중고 경차",
+            "price": 10,
+            "emoji": "🚙"
+          },
+          {
+            "id": 11,
+            "name": "준중형 신차",
+            "price": 20,
+            "emoji": "🚘"
+          },
+          {
+            "id": 12,
+            "name": "수입 스포츠카",
+            "price": 35,
+            "emoji": "🏎️"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "집",
+        "emoji": "🏠",
+        "options": [
+          {
+            "id": 13,
+            "name": "원룸 월세",
+            "price": 5,
+            "emoji": "🛏️"
+          },
+          {
+            "id": 14,
+            "name": "서울 아파트 전세",
+            "price": 20,
+            "emoji": "🏢"
+          },
+          {
+            "id": 15,
+            "name": "한강뷰 자가",
+            "price": 40,
+            "emoji": "🌉"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "직업",
+        "emoji": "💼",
+        "options": [
+          {
+            "id": 16,
+            "name": "칼퇴 보장 공무원",
+            "price": 10,
+            "emoji": "🗂️"
+          },
+          {
+            "id": 17,
+            "name": "전문직",
+            "price": 20,
+            "emoji": "🩺"
+          },
+          {
+            "id": 18,
+            "name": "하고 싶은 일로 성공",
+            "price": 30,
+            "emoji": "🎤"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "연봉",
+        "emoji": "💰",
+        "options": [
+          {
+            "id": 19,
+            "name": "3천만원",
+            "price": 5,
+            "emoji": "💵"
+          },
+          {
+            "id": 20,
+            "name": "7천만원",
+            "price": 15,
+            "emoji": "💴"
+          },
+          {
+            "id": 21,
+            "name": "2억",
+            "price": 30,
+            "emoji": "💎"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "외모",
+        "emoji": "✨",
+        "options": [
+          {
+            "id": 22,
+            "name": "호감형",
+            "price": 10,
+            "emoji": "😊"
+          },
+          {
+            "id": 23,
+            "name": "어딜 가나 눈에 띔",
+            "price": 20,
+            "emoji": "😎"
+          },
+          {
+            "id": 24,
+            "name": "연예인급",
+            "price": 30,
+            "emoji": "🌟"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "건강",
+        "emoji": "💪",
+        "options": [
+          {
+            "id": 25,
+            "name": "평범하게 건강",
+            "price": 5,
+            "emoji": "🙂"
+          },
+          {
+            "id": 26,
+            "name": "잔병치레 없음",
+            "price": 15,
+            "emoji": "🏃"
+          },
+          {
+            "id": 27,
+            "name": "100세까지 팔팔",
+            "price": 25,
+            "emoji": "🦾"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "연인",
+        "emoji": "💑",
+        "options": [
+          {
+            "id": 28,
+            "name": "착하고 성실한 사람",
+            "price": 10,
+            "emoji": "🤝"
+          },
+          {
+            "id": 29,
+            "name": "운명 같은 사랑",
+            "price": 25,
+            "emoji": "💘"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "여행",
+        "emoji": "✈️",
+        "options": [
+          {
+            "id": 30,
+            "name": "1년에 한 번 국내",
+            "price": 5,
+            "emoji": "🚌"
+          },
+          {
+            "id": 31,
+            "name": "1년에 두 번 해외",
+            "price": 15,
+            "emoji": "🛫"
+          },
+          {
+            "id": 32,
+            "name": "세계 일주",
+            "price": 25,
+            "emoji": "🌍"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "100만원으로 이상형 만들기",
+    "description": "예산 안에서 고르는 나의 이상형. 다 가진 사람은 없다는 걸 깨닫게 됩니다.",
+    "budget": 100,
+    "allowSkip": true,
+    "categories": [
+      {
+        "id": 1,
+        "name": "외모",
+        "emoji": "😊",
+        "options": [
+          {
+            "id": 9,
+            "name": "내 눈에만 귀여움",
+            "price": 10,
+            "emoji": "🥰"
+          },
+          {
+            "id": 10,
+            "name": "첫인상 호감",
+            "price": 20,
+            "emoji": "🙂"
+          },
+          {
+            "id": 11,
+            "name": "지나가면 다들 돌아봄",
+            "price": 30,
+            "emoji": "🌟"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "키",
+        "emoji": "📏",
+        "options": [
+          {
+            "id": 12,
+            "name": "나랑 비슷",
+            "price": 5,
+            "emoji": "👟"
+          },
+          {
+            "id": 13,
+            "name": "딱 좋은 키",
+            "price": 15,
+            "emoji": "🧍"
+          },
+          {
+            "id": 14,
+            "name": "모델 키",
+            "price": 25,
+            "emoji": "📐"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "성격",
+        "emoji": "🌿",
+        "options": [
+          {
+            "id": 15,
+            "name": "무난하고 둥글둥글",
+            "price": 5,
+            "emoji": "☁️"
+          },
+          {
+            "id": 16,
+            "name": "다정다감",
+            "price": 20,
+            "emoji": "🫶"
+          },
+          {
+            "id": 17,
+            "name": "말 안 해도 내 마음 앎",
+            "price": 30,
+            "emoji": "🔮"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "재력",
+        "emoji": "💳",
+        "options": [
+          {
+            "id": 18,
+            "name": "같이 모으는 중",
+            "price": 5,
+            "emoji": "🐷"
+          },
+          {
+            "id": 19,
+            "name": "여유 있는 편",
+            "price": 15,
+            "emoji": "💼"
+          },
+          {
+            "id": 20,
+            "name": "건물주",
+            "price": 35,
+            "emoji": "🏙️"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "유머",
+        "emoji": "😂",
+        "options": [
+          {
+            "id": 21,
+            "name": "리액션 장인",
+            "price": 10,
+            "emoji": "👏"
+          },
+          {
+            "id": 22,
+            "name": "웃음 코드 일치",
+            "price": 20,
+            "emoji": "🎯"
+          },
+          {
+            "id": 23,
+            "name": "같이 있으면 배꼽 빠짐",
+            "price": 25,
+            "emoji": "🤣"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "요리 실력",
+        "emoji": "🍳",
+        "options": [
+          {
+            "id": 24,
+            "name": "라면은 기가 막힘",
+            "price": 5,
+            "emoji": "🍜"
+          },
+          {
+            "id": 25,
+            "name": "집밥 잘함",
+            "price": 15,
+            "emoji": "🍲"
+          },
+          {
+            "id": 26,
+            "name": "셰프급",
+            "price": 25,
+            "emoji": "👨‍🍳"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "연락",
+        "emoji": "📱",
+        "options": [
+          {
+            "id": 27,
+            "name": "할 일 하고 연락",
+            "price": 5,
+            "emoji": "📨"
+          },
+          {
+            "id": 28,
+            "name": "틈틈이 연락",
+            "price": 10,
+            "emoji": "💬"
+          },
+          {
+            "id": 29,
+            "name": "칼답",
+            "price": 20,
+            "emoji": "⚡"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "취미",
+        "emoji": "🎮",
+        "options": [
+          {
+            "id": 30,
+            "name": "각자 취미 존중",
+            "price": 5,
+            "emoji": "🎧"
+          },
+          {
+            "id": 31,
+            "name": "취미 하나가 같음",
+            "price": 15,
+            "emoji": "🎳"
+          },
+          {
+            "id": 32,
+            "name": "취미가 전부 같음",
+            "price": 25,
+            "emoji": "🧩"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "100만원으로 내 집 꾸미기",
+    "description": "이사한 첫 집, 가구·가전 예산은 100만원. 침대냐 소파냐, 그것이 문제.",
+    "budget": 100,
+    "allowSkip": true,
+    "categories": [
+      {
+        "id": 1,
+        "name": "침대",
+        "emoji": "🛏️",
+        "options": [
+          {
+            "id": 9,
+            "name": "매트리스만",
+            "price": 5,
+            "emoji": "🧺"
+          },
+          {
+            "id": 10,
+            "name": "원목 침대",
+            "price": 15,
+            "emoji": "🪵"
+          },
+          {
+            "id": 11,
+            "name": "호텔식 침대",
+            "price": 30,
+            "emoji": "🏨"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "소파",
+        "emoji": "🛋️",
+        "options": [
+          {
+            "id": 12,
+            "name": "빈백 하나",
+            "price": 5,
+            "emoji": "🫘"
+          },
+          {
+            "id": 13,
+            "name": "3인용 패브릭",
+            "price": 15,
+            "emoji": "🛋️"
+          },
+          {
+            "id": 14,
+            "name": "가죽 리클라이너",
+            "price": 35,
+            "emoji": "🪑"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "TV",
+        "emoji": "📺",
+        "options": [
+          {
+            "id": 15,
+            "name": "32인치",
+            "price": 5,
+            "emoji": "📺"
+          },
+          {
+            "id": 16,
+            "name": "65인치",
+            "price": 15,
+            "emoji": "🖥️"
+          },
+          {
+            "id": 17,
+            "name": "빔프로젝터 + 스크린",
+            "price": 25,
+            "emoji": "📽️"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "주방",
+        "emoji": "🍳",
+        "options": [
+          {
+            "id": 18,
+            "name": "기본 냄비 세트",
+            "price": 5,
+            "emoji": "🥘"
+          },
+          {
+            "id": 19,
+            "name": "에어프라이어 + 식세기",
+            "price": 15,
+            "emoji": "🍟"
+          },
+          {
+            "id": 20,
+            "name": "아일랜드 키친",
+            "price": 30,
+            "emoji": "🏝️"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "조명",
+        "emoji": "💡",
+        "options": [
+          {
+            "id": 21,
+            "name": "원래 있던 형광등",
+            "price": 0,
+            "emoji": "🔦"
+          },
+          {
+            "id": 22,
+            "name": "무드등",
+            "price": 5,
+            "emoji": "🕯️"
+          },
+          {
+            "id": 23,
+            "name": "디자이너 조명",
+            "price": 15,
+            "emoji": "💡"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "식물",
+        "emoji": "🪴",
+        "options": [
+          {
+            "id": 24,
+            "name": "다육이 하나",
+            "price": 3,
+            "emoji": "🌵"
+          },
+          {
+            "id": 25,
+            "name": "몬스테라",
+            "price": 8,
+            "emoji": "🌿"
+          },
+          {
+            "id": 26,
+            "name": "거실 실내 정원",
+            "price": 20,
+            "emoji": "🌳"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "책상",
+        "emoji": "🖥️",
+        "options": [
+          {
+            "id": 27,
+            "name": "접이식 테이블",
+            "price": 3,
+            "emoji": "📦"
+          },
+          {
+            "id": 28,
+            "name": "모션 데스크",
+            "price": 15,
+            "emoji": "⬆️"
+          },
+          {
+            "id": 29,
+            "name": "듀얼 모니터 풀세팅",
+            "price": 25,
+            "emoji": "🖱️"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "욕실",
+        "emoji": "🛁",
+        "options": [
+          {
+            "id": 30,
+            "name": "비데 설치",
+            "price": 5,
+            "emoji": "🚽"
+          },
+          {
+            "id": 31,
+            "name": "건식 욕실 리모델링",
+            "price": 15,
+            "emoji": "🧼"
+          },
+          {
+            "id": 32,
+            "name": "욕조 + 반신욕",
+            "price": 25,
+            "emoji": "🛁"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "100만원으로 내 회사 고르기",
+    "description": "연봉만 보고 갈래, 워라밸 보고 갈래? 100만원으로 나만의 회사를 조립해 보세요.",
+    "budget": 100,
+    "allowSkip": true,
+    "categories": [
+      {
+        "id": 1,
+        "name": "연봉",
+        "emoji": "💰",
+        "options": [
+          {
+            "id": 8,
+            "name": "업계 평균",
+            "price": 10,
+            "emoji": "💵"
+          },
+          {
+            "id": 9,
+            "name": "평균보다 30% 높음",
+            "price": 25,
+            "emoji": "💴"
+          },
+          {
+            "id": 10,
+            "name": "업계 최고",
+            "price": 40,
+            "emoji": "💎"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "워라밸",
+        "emoji": "⏰",
+        "options": [
+          {
+            "id": 11,
+            "name": "가끔 야근",
+            "price": 5,
+            "emoji": "🌙"
+          },
+          {
+            "id": 12,
+            "name": "칼퇴 보장",
+            "price": 20,
+            "emoji": "🏃"
+          },
+          {
+            "id": 13,
+            "name": "주 4일제",
+            "price": 40,
+            "emoji": "🗓️"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "복지",
+        "emoji": "🎁",
+        "options": [
+          {
+            "id": 14,
+            "name": "기본만",
+            "price": 0,
+            "emoji": "📄"
+          },
+          {
+            "id": 15,
+            "name": "식대 + 간식바",
+            "price": 10,
+            "emoji": "🍪"
+          },
+          {
+            "id": 16,
+            "name": "자율 복지 포인트",
+            "price": 20,
+            "emoji": "🎟️"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "출퇴근",
+        "emoji": "🚇",
+        "options": [
+          {
+            "id": 17,
+            "name": "편도 1시간",
+            "price": 0,
+            "emoji": "🚌"
+          },
+          {
+            "id": 18,
+            "name": "편도 30분",
+            "price": 10,
+            "emoji": "🚲"
+          },
+          {
+            "id": 19,
+            "name": "풀 재택",
+            "price": 35,
+            "emoji": "🏡"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "동료",
+        "emoji": "🤝",
+        "options": [
+          {
+            "id": 20,
+            "name": "무난한 사람들",
+            "price": 5,
+            "emoji": "🙂"
+          },
+          {
+            "id": 21,
+            "name": "배울 게 많은 선배",
+            "price": 15,
+            "emoji": "🧑‍🏫"
+          },
+          {
+            "id": 22,
+            "name": "친구 같은 팀",
+            "price": 20,
+            "emoji": "🍻"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "성장",
+        "emoji": "📈",
+        "options": [
+          {
+            "id": 23,
+            "name": "익숙한 루틴 업무",
+            "price": 0,
+            "emoji": "🔁"
+          },
+          {
+            "id": 24,
+            "name": "새 프로젝트 기회",
+            "price": 10,
+            "emoji": "🚀"
+          },
+          {
+            "id": 25,
+            "name": "해외 연수",
+            "price": 20,
+            "emoji": "🌏"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "안정성",
+        "emoji": "🛡️",
+        "options": [
+          {
+            "id": 26,
+            "name": "갓 시작한 스타트업",
+            "price": 0,
+            "emoji": "🌱"
+          },
+          {
+            "id": 27,
+            "name": "탄탄한 중견기업",
+            "price": 10,
+            "emoji": "🏢"
+          },
+          {
+            "id": 28,
+            "name": "정년 보장",
+            "price": 25,
+            "emoji": "🏛️"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "100만원으로 꿈의 여행",
+    "description": "목적지부터 숙소, 동행까지. 100만원으로 짜는 인생 여행 한 번.",
+    "budget": 100,
+    "allowSkip": true,
+    "categories": [
+      {
+        "id": 1,
+        "name": "목적지",
+        "emoji": "🗺️",
+        "options": [
+          {
+            "id": 9,
+            "name": "제주도",
+            "price": 10,
+            "emoji": "🍊"
+          },
+          {
+            "id": 10,
+            "name": "일본",
+            "price": 15,
+            "emoji": "🗾"
+          },
+          {
+            "id": 11,
+            "name": "유럽",
+            "price": 30,
+            "emoji": "🏰"
+          },
+          {
+            "id": 12,
+            "name": "남미 일주",
+            "price": 40,
+            "emoji": "🦙"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "항공",
+        "emoji": "✈️",
+        "options": [
+          {
+            "id": 13,
+            "name": "저가 항공",
+            "price": 5,
+            "emoji": "🎫"
+          },
+          {
+            "id": 14,
+            "name": "일반석",
+            "price": 10,
+            "emoji": "💺"
+          },
+          {
+            "id": 15,
+            "name": "비즈니스석",
+            "price": 30,
+            "emoji": "🥂"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "숙소",
+        "emoji": "🏨",
+        "options": [
+          {
+            "id": 16,
+            "name": "게스트하우스",
+            "price": 5,
+            "emoji": "🛏️"
+          },
+          {
+            "id": 17,
+            "name": "4성급 호텔",
+            "price": 15,
+            "emoji": "🏨"
+          },
+          {
+            "id": 18,
+            "name": "오션뷰 풀빌라",
+            "price": 30,
+            "emoji": "🌊"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "기간",
+        "emoji": "📅",
+        "options": [
+          {
+            "id": 19,
+            "name": "2박 3일",
+            "price": 5,
+            "emoji": "🌙"
+          },
+          {
+            "id": 20,
+            "name": "일주일",
+            "price": 15,
+            "emoji": "🗓️"
+          },
+          {
+            "id": 21,
+            "name": "한 달 살기",
+            "price": 30,
+            "emoji": "🏡"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "동행",
+        "emoji": "👫",
+        "options": [
+          {
+            "id": 22,
+            "name": "혼자",
+            "price": 0,
+            "emoji": "🎒"
+          },
+          {
+            "id": 23,
+            "name": "제일 친한 친구",
+            "price": 10,
+            "emoji": "🤞"
+          },
+          {
+            "id": 24,
+            "name": "가족 다 같이",
+            "price": 20,
+            "emoji": "👨‍👩‍👧‍👦"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "식도락",
+        "emoji": "🍣",
+        "options": [
+          {
+            "id": 25,
+            "name": "현지 편의점 투어",
+            "price": 5,
+            "emoji": "🍙"
+          },
+          {
+            "id": 26,
+            "name": "맛집 투어",
+            "price": 15,
+            "emoji": "🍜"
+          },
+          {
+            "id": 27,
+            "name": "매일 미슐랭",
+            "price": 30,
+            "emoji": "⭐"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "쇼핑",
+        "emoji": "🛍️",
+        "options": [
+          {
+            "id": 28,
+            "name": "기념품 몇 개",
+            "price": 5,
+            "emoji": "🧲"
+          },
+          {
+            "id": 29,
+            "name": "면세 한도까지",
+            "price": 15,
+            "emoji": "🧾"
+          },
+          {
+            "id": 30,
+            "name": "명품 하나",
+            "price": 25,
+            "emoji": "👜"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "날씨",
+        "emoji": "☀️",
+        "options": [
+          {
+            "id": 31,
+            "name": "운에 맡긴다",
+            "price": 0,
+            "emoji": "🌦️"
+          },
+          {
+            "id": 32,
+            "name": "내내 맑음",
+            "price": 10,
+            "emoji": "☀️"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "100만원으로 학창시절 다시 살기",
+    "description": "딱 한 번 다시 다닐 수 있다면. 성적이냐 첫사랑이냐, 100만원으로 골라 보세요.",
+    "budget": 100,
+    "allowSkip": true,
+    "categories": [
+      {
+        "id": 1,
+        "name": "성적",
+        "emoji": "📚",
+        "options": [
+          {
+            "id": 9,
+            "name": "중간은 감",
+            "price": 5,
+            "emoji": "📘"
+          },
+          {
+            "id": 10,
+            "name": "반 1등",
+            "price": 15,
+            "emoji": "📗"
+          },
+          {
+            "id": 11,
+            "name": "전교 1등",
+            "price": 35,
+            "emoji": "🏅"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "외모",
+        "emoji": "✨",
+        "options": [
+          {
+            "id": 12,
+            "name": "그때 그대로",
+            "price": 0,
+            "emoji": "🙂"
+          },
+          {
+            "id": 13,
+            "name": "졸업사진 잘 나옴",
+            "price": 10,
+            "emoji": "📸"
+          },
+          {
+            "id": 14,
+            "name": "학교 유명인",
+            "price": 25,
+            "emoji": "🌟"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "친구",
+        "emoji": "🧑‍🤝‍🧑",
+        "options": [
+          {
+            "id": 15,
+            "name": "단짝 한 명",
+            "price": 10,
+            "emoji": "🤝"
+          },
+          {
+            "id": 16,
+            "name": "늘 함께하는 무리",
+            "price": 15,
+            "emoji": "👯"
+          },
+          {
+            "id": 17,
+            "name": "전교생이 친구",
+            "price": 25,
+            "emoji": "🎉"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "연애",
+        "emoji": "💌",
+        "options": [
+          {
+            "id": 18,
+            "name": "짝사랑만 3년",
+            "price": 5,
+            "emoji": "🫣"
+          },
+          {
+            "id": 19,
+            "name": "풋풋한 첫사랑",
+            "price": 15,
+            "emoji": "🌸"
+          },
+          {
+            "id": 20,
+            "name": "졸업까지 쭉 연애",
+            "price": 25,
+            "emoji": "💞"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "동아리",
+        "emoji": "🎸",
+        "options": [
+          {
+            "id": 21,
+            "name": "귀가부",
+            "price": 0,
+            "emoji": "🏠"
+          },
+          {
+            "id": 22,
+            "name": "밴드부",
+            "price": 10,
+            "emoji": "🎸"
+          },
+          {
+            "id": 23,
+            "name": "전국대회 우승",
+            "price": 25,
+            "emoji": "🏆"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "용돈",
+        "emoji": "💵",
+        "options": [
+          {
+            "id": 24,
+            "name": "한 달 3만원",
+            "price": 5,
+            "emoji": "🪙"
+          },
+          {
+            "id": 25,
+            "name": "한 달 10만원",
+            "price": 10,
+            "emoji": "💵"
+          },
+          {
+            "id": 26,
+            "name": "부모님 카드 한 장",
+            "price": 25,
+            "emoji": "💳"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "체육",
+        "emoji": "⚽",
+        "options": [
+          {
+            "id": 27,
+            "name": "평범한 운동신경",
+            "price": 5,
+            "emoji": "👟"
+          },
+          {
+            "id": 28,
+            "name": "계주 대표",
+            "price": 15,
+            "emoji": "🏃"
+          },
+          {
+            "id": 29,
+            "name": "체육대회 MVP",
+            "price": 20,
+            "emoji": "🥇"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "수학여행",
+        "emoji": "🚌",
+        "options": [
+          {
+            "id": 30,
+            "name": "경주",
+            "price": 5,
+            "emoji": "🏯"
+          },
+          {
+            "id": 31,
+            "name": "제주도",
+            "price": 10,
+            "emoji": "🍊"
+          },
+          {
+            "id": 32,
+            "name": "해외 수학여행",
+            "price": 20,
+            "emoji": "✈️"
+          }
+        ]
+      }
+    ]
+  }
+]
